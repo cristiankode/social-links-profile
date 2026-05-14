@@ -28,7 +28,7 @@ social-links-profile
 │       └── index.css
 ├── index.html
 ├── README.md
-└── structure.txt
+└── .gitignore
 ```
 
 ## Features
